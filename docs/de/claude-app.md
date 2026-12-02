@@ -253,6 +253,6 @@ Jedes Beispiel zeigt das unveränderte Original und die Claude-App auf denselben
 | InvoicePlane | PHP, MySQL | [ansehen](https://eqlserver.de/poc-invoiceplane-claude-app/) | [ansehen](https://eqlserver.de/poc-invoiceplane-claude-app/en.html) |
 | TurboCASH | Delphi, Firebird | [ansehen](https://eqlserver.de/poc-turbocash-claude-app/) | [ansehen](https://eqlserver.de/poc-turbocash-claude-app/en.html) |
 | Hausverwaltung | PowerBuilder 6.5, SQL Anywhere | [ansehen](https://eqlserver.de/poc-hausverwaltung-claude-app/) | [ansehen](https://eqlserver.de/poc-hausverwaltung-claude-app/en.html) |
-| Fakturierung | Delphi, Paradox (BDE) | [ansehen](https://eqlserver.de/poc-fakturierung-claude-app/) | [ansehen](https://eqlserver.de/poc-fakturierung-claude-app/en.html) |
+| FaktuLux | Delphi, Paradox (BDE) | [ansehen](https://eqlserver.de/poc-fakturierung-claude-app/) | [ansehen](https://eqlserver.de/poc-fakturierung-claude-app/en.html) |
 
 Mehr auf [eqlmaker.org](https://eqlmaker.org/de/#claude-app).

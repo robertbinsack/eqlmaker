@@ -246,6 +246,6 @@ both directions and the installation as a Claude app.
 | InvoicePlane | PHP, MySQL | [watch](https://eqlserver.de/poc-invoiceplane-claude-app/) | [watch](https://eqlserver.de/poc-invoiceplane-claude-app/en.html) |
 | TurboCASH | Delphi, Firebird | [watch](https://eqlserver.de/poc-turbocash-claude-app/) | [watch](https://eqlserver.de/poc-turbocash-claude-app/en.html) |
 | Property management | PowerBuilder 6.5, SQL Anywhere | [watch](https://eqlserver.de/poc-hausverwaltung-claude-app/) | [watch](https://eqlserver.de/poc-hausverwaltung-claude-app/en.html) |
-| Invoicing application | Delphi, Paradox (BDE) | [watch](https://eqlserver.de/poc-fakturierung-claude-app/) | [watch](https://eqlserver.de/poc-fakturierung-claude-app/en.html) |
+| FaktuLux | Delphi, Paradox (BDE) | [watch](https://eqlserver.de/poc-fakturierung-claude-app/) | [watch](https://eqlserver.de/poc-fakturierung-claude-app/en.html) |
 
 More on [eqlmaker.org](https://eqlmaker.org/#claude-app).
